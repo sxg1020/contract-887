@@ -1,0 +1,8 @@
+*.pdf
+*.env*
+.dev.vars*
+.wrangler/
+node_modules/
+*.txt
+*.json
+*.png
